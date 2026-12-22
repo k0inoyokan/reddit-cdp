@@ -28,3 +28,9 @@ if(MSVC)
 else()
     target_compile_options(reddit_cdp_core INTERFACE -Wall -Wextra -Wpedantic)
 endif()
+
+add_library(reddit_cdp_impl STATIC
+    src/JsonStorageRepository.cpp
+    src/FfmpegMediaMuxer.cpp
+)
+target_link_libraries(reddit_cdp_impl PUBLIC reddit_cdp_core)
