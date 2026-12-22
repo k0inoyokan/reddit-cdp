@@ -274,7 +274,6 @@ std::optional<std::string> CdpScraper::fetchDebuggerWsUrl(
                 }
 
                 ix::HttpClient httpClient;
-                httpClient.set civilTimeOut(5);
                 ix::HttpRequestArgsPtr args = httpClient.createRequestArgs();
                 args->connectTimeout = 5;
                 args->transferTimeout = 10;
