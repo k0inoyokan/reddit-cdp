@@ -32,5 +32,6 @@ endif()
 add_library(reddit_cdp_impl STATIC
     src/JsonStorageRepository.cpp
     src/FfmpegMediaMuxer.cpp
+    src/CdpScraper.cpp
 )
 target_link_libraries(reddit_cdp_impl PUBLIC reddit_cdp_core)
